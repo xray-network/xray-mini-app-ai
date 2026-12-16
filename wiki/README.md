@@ -15,6 +15,6 @@ npm run build --workspaces=false
 npm run deploy --workspaces=false
 ```
 
-Development and preview use port 10017. The `wiki-mini-apps-ai-docs` Worker serves `build/mini-apps/ai`
+Development and preview use port 10017. The `wiki-xray-mini-app-ai-docs` Worker serves `build/mini-apps/ai`
 through its exact path and wildcard route. Rspress builds with base `/mini-apps/ai/`; Wrangler uploads
 `build/` so requests keep that prefix. The build does not deploy.
